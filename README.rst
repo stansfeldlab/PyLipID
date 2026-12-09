@@ -20,6 +20,8 @@ Jupyter notebooks.
 
 Documentation: https://stansfeldlab.github.io/PyLipID/
 
+Explore the `interactive membrane views example <https://stansfeldlab.github.io/PyLipID/_static/membrane-comparison/index.html>`_, including the aligned sequence and a side-by-side binding-site comparison.
+
 Features
 ========
 

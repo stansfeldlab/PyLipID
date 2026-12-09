@@ -5,6 +5,17 @@ Gallery
 =======
 
 
+**Interactive membrane views**
+
+Open the `3SN6 cholesterol example <_static/membrane-comparison/index.html>`_
+to explore a topology plot, snake plot, top view and aligned sequence. The
+example compares cholesterol binding sites 4 and 7 on the same residue
+layout and occupancy scale, and offers the aligned data as a CSV.
+
+Colours are from the saved PyLipID example analysis. Coordinates and
+leaflet heights come from one starting configuration, and secondary
+structure comes from the matching atomistic receptor.
+
 **Most representative bound poses**
 
 .. image:: static/top_ranked_poses.png
