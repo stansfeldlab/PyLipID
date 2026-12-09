@@ -14,6 +14,7 @@ pylipid.api
       ~LipidInteraction.collect_residue_contacts
       ~LipidInteraction.compute_residue_duration
       ~LipidInteraction.compute_residue_occupancy
+      ~LipidInteraction.occupancy_table
       ~LipidInteraction.compute_residue_lipidcount
       ~LipidInteraction.compute_residue_koff
       ~LipidInteraction.compute_binding_nodes
@@ -57,6 +58,8 @@ pylipid.api
       ~LipidInteraction.res_time_bs
       ~LipidInteraction.residue
       ~LipidInteraction.binding_site
+
+.. autofunction:: compare_lipid_atom_groups
 
 
 

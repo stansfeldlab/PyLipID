@@ -682,6 +682,50 @@ class LipidInteraction:
         else:
             return [self._occupancy[residue_id] for residue_id in selected_residue_id]
 
+    def occupancy_table(self, level="residue"):
+        """Return occupancy separately for each trajectory and protein copy.
+
+        Parameters
+        ----------
+        level : {"residue", "site"}, default="residue"
+            Use residue contacts or the binding sites from this analysis. Site
+            occupancy is calculated over the union of the member-residue
+            contacts in each frame.
+
+        Returns
+        -------
+        pandas.DataFrame
+            A long-form table with zero-based trajectory and copy indices,
+            trajectory filename, lipid name and occupancy in percent. Residue
+            rows include the PyLipID residue ID and label; site rows include
+            the site ID and its member residue IDs. Average copies within each
+            trajectory before calculating between-repeat statistics.
+        """
+        if level == "residue":
+            self.compute_residue_occupancy()
+            columns = ["Residue ID", "Residue"]
+            entities = list(zip(self._protein_residue_id, self._residue_list))
+            occupancy = self._occupancy
+        elif level == "site":
+            if getattr(self, "_node_list", None) is None:
+                self.compute_binding_nodes(print_data=False)
+            columns = ["Binding Site ID", "Residue IDs"]
+            entities = [(i, tuple(nodes)) for i, nodes in enumerate(self._node_list)]
+            occupancy = {}
+            if entities:
+                self.compute_site_occupancy()
+                occupancy = self._occupancy_BS
+        else:
+            raise ValueError("level must be 'residue' or 'site'.")
+
+        columns += ["Trajectory Index", "Trajectory", "Protein Copy", "Lipid", "Occupancy (%)"]
+        rows = []
+        for entity in entities:
+            for index, value in enumerate(occupancy[entity[0]]):
+                repeat, copy = divmod(index, self._nprot)
+                rows.append((*entity, repeat, str(self.trajfile_list[repeat]), copy, self._lipid, value))
+        return pd.DataFrame.from_records(rows, columns=columns)
+
     def compute_residue_lipidcount(self, residue_id=None):
         """Calculate the average number of contacting lipids for residues.
 

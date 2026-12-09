@@ -30,3 +30,4 @@ and binding sites.
 """
 
 from .api import LipidInteraction
+from .comparison import compare_lipid_atom_groups
