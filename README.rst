@@ -8,8 +8,10 @@ PyLipID - Analysis of Protein–Lipid Interactions from Molecular Dynamics
 .. image:: https://img.shields.io/pypi/pyversions/PyLipID
    :target: https://pypi.org/project/pylipid/
 
-.. image:: docs/static/pylipid_logo_smallsize.png
+.. image:: docs/static/pylipid-wordmark.svg
+   :alt: PyLipID logo
    :align: center
+   :width: 320px
 
 PyLipID is a Python package for analysing lipid–protein interactions from
 Molecular Dynamics (MD) simulations. It supports coarse-grained and all-atom
