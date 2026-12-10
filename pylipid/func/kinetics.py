@@ -111,18 +111,27 @@ def cal_koff(durations, t_total, timestep, nbootstrap=10, initial_guess=[1., 1.,
            of biomolecules. 1993. Journal of Computational Chemistry.
 
     """
-    # calculate original residence time
     delta_t_list = np.arange(0, t_total, timestep)
-    survival_func = cal_survival_func(durations, np.max(t_total), delta_t_list)
-    survival_rates = np.array([survival_func[delta_t] for delta_t in delta_t_list])
-    res_time, _, r_squared, params = _curve_fitting(survival_func, delta_t_list, initial_guess)
+    trajectory_length = np.max(t_total)
+    fit_cache = {}
+
+    def fit_sample(sample):
+        survival_func = cal_survival_func(sample, trajectory_length, delta_t_list)
+        rates = np.array([survival_func[delta_t] for delta_t in delta_t_list])
+        # Bootstrap draws can give exactly the same curve, especially with few contacts.
+        key = rates.tobytes()
+        if key not in fit_cache:
+            fit_cache[key] = _curve_fitting(delta_t_list, rates, initial_guess)
+        res_time, params = fit_cache[key]
+        fitted = _bi_expo(delta_t_list, *params)
+        r_squared = 1 - np.sum((np.nan_to_num(fitted) - np.nan_to_num(rates)) ** 2) / np.sum(
+            (rates - np.mean(rates)) ** 2)
+        ks = sorted(abs(k) for k in params[:2])
+        return res_time, rates, fitted, r_squared, ks
+
+    res_time, survival_rates, n_fitted, r_squared, ks = fit_sample(durations)
     if cap and res_time > t_total:
         res_time = t_total
-    n_fitted = _bi_expo(np.array(delta_t_list), *params)
-    r_squared = 1 - np.sum((np.nan_to_num(n_fitted) - np.nan_to_num(survival_rates)) ** 2) / np.sum(
-        (survival_rates - np.mean(survival_rates)) ** 2)
-    ks = [abs(k) for k in params[:2]]
-    ks.sort() # the smaller k is considered as koff
 
     # calculate bootstrapped residence time
     if nbootstrap > 0:
@@ -132,15 +141,7 @@ def cal_koff(durations, t_total, timestep, nbootstrap=10, initial_guess=[1., 1.,
         survival_rates_boot_set = []
         n_fitted_boot_set = []
         for duration_boot in duration_boot_set:
-            survival_func_boot = cal_survival_func(duration_boot, np.max(t_total), delta_t_list)
-            survival_rates_boot = np.array([survival_func_boot[delta_t] for delta_t in delta_t_list])
-            _, _, r_squared_boot, params_boot = _curve_fitting(survival_func_boot, delta_t_list,
-                                                                                                initial_guess)
-            n_fitted_boot = _bi_expo(np.array(delta_t_list), *params_boot)
-            r_squared_boot = 1 - np.sum((np.nan_to_num(n_fitted_boot) - np.nan_to_num(survival_rates_boot)) ** 2) / np.sum(
-                (survival_rates_boot - np.mean(survival_rates_boot)) ** 2)
-            ks_boot = [abs(k) for k in params_boot[:2]]
-            ks_boot.sort()
+            _, survival_rates_boot, n_fitted_boot, r_squared_boot, ks_boot = fit_sample(duration_boot)
             ks_boot_set.append(ks_boot)
             r_squared_boot_set.append(r_squared_boot)
             survival_rates_boot_set.append(survival_rates_boot)
@@ -223,23 +224,27 @@ def cal_survival_func(durations, t_total, delta_t_list):
     return survival_func
 
 
-def _curve_fitting(survival_func, delta_t_list, initial_guess):
-    r"""Fit the exponential curve :math:`y=Ae^{-k_1\Delta t}+Be^{-k_2\Delta t}`"""
-    survival_rates = np.nan_to_num([survival_func[delta_t] for delta_t in delta_t_list]) # y
+def _curve_fitting(delta_t_list, survival_rates, initial_guess):
+    """Fit a biexponential curve and return the residence time and parameters."""
+    last_k1 = last_k2 = first_term = second_term = None
+
+    def model(x, k1, k2, A, B):
+        nonlocal last_k1, last_k2, first_term, second_term
+        # The fitter holds x fixed and changes one parameter at a time to estimate derivatives.
+        if last_k1 != k1:
+            first_term = np.exp(-k1 * x)
+            last_k1 = k1
+        if last_k2 != k2:
+            second_term = np.exp(-k2 * x)
+            last_k2 = k2
+        return A * first_term + B * second_term
+
     try:
-        popt, pcov = curve_fit(_bi_expo, np.array(delta_t_list), np.array(survival_rates), p0=initial_guess, maxfev=100000)
-        n_fitted = _bi_expo(np.array(delta_t_list, dtype=np.longdouble), *popt)        
-        r_squared = 1 - np.sum((np.nan_to_num(n_fitted) -
-                                np.nan_to_num(survival_rates))**2)/np.sum((survival_rates - np.mean(survival_rates))**2)
-        ks = [abs(k) for k in popt[:2]]
-        koff = np.min(ks)
-        res_time = 1/koff
+        params, _ = curve_fit(model, delta_t_list, np.nan_to_num(survival_rates),
+                              p0=initial_guess, maxfev=100000)
     except RuntimeError:
-        koff = 0
-        res_time = 0
-        r_squared = 0
-        popt = [0, 0, 0, 0]
-    return res_time, koff, r_squared, popt
+        return 0, [0, 0, 0, 0]
+    return 1 / np.min(np.abs(params[:2])), params
 
 
 def _bi_expo(x, k1, k2, A, B):

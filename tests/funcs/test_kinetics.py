@@ -7,6 +7,7 @@ import pytest
 import numpy as np
 import shutil
 from pylipid.func import cal_koff, cal_survival_func
+from pylipid.func import kinetics
 from pylipid.api import LipidInteraction
 
 
@@ -46,3 +47,21 @@ class TestKinetics:
                                              nbootstrap=5,
                                              initial_guess=[1, 1, 1, 1])
         assert isinstance(properties, dict)
+
+    def test_identical_bootstraps_reuse_the_fit(self, monkeypatch):
+        original_fit = kinetics.curve_fit
+        fit_calls = []
+
+        def track_fit(model, times, rates, **kwargs):
+            fit_calls.append(rates)
+            return original_fit(model, times, rates, **kwargs)
+
+        monkeypatch.setattr(kinetics, "curve_fit", track_fit)
+        _, _, result = cal_koff([3.0, 3.0], t_total=6.0, timestep=0.25, nbootstrap=4)
+
+        assert len(fit_calls) == 1
+        assert len(result["n_fitted_boot_set"]) == 4
+        for rates, fitted in zip(result["survival_rates_boot_set"], result["n_fitted_boot_set"]):
+            np.testing.assert_array_equal(rates, result["survival_rates"])
+            np.testing.assert_array_equal(fitted, result["n_fitted"])
+            assert not np.shares_memory(fitted, result["n_fitted"])
