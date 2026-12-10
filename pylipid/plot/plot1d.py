@@ -28,6 +28,23 @@ import logomaker
 __all__ = ["plot_residue_data", "plot_residue_data_logo",
            "plot_binding_site_data", "plot_surface_area", "AxisIndex"]
 
+# MemProtMD's amino-acid palette, using its light-background ink for AILV.
+_MEMPROTMD_INK = "#101a30"
+_MEMPROTMD_COLORS = {
+    residue: color
+    for residues, color in (
+        ("KR", "#2f6fd0"),
+        ("H", "#5b9ae0"),
+        ("DE", "#c43c4b"),
+        ("AILV", _MEMPROTMD_INK),
+        ("FWY", "#7a4fc4"),
+        ("CM", "#c09000"),
+        ("STNQ", "#17946b"),
+        ("GP", "#e07b1a"),
+    )
+    for residue in residues
+}
+
 
 def plot_residue_data(residue_index, interactions, gap=200, ylabel=None,
                       fn=None, title=None, fig_close=False):
@@ -161,10 +178,10 @@ def plot_residue_data_logo(residue_index, logos, interactions, gap=1000, letter_
     letter_map : dict, optional, default=None
             A dictionary that maps provided names to single-letter logos in the form of
             {"provided name": "single_letter logo"}.
-    color_scheme : str, optional, default="chemistry"
+    color_scheme : str or dict, optional, default="chemistry"
             The color scheme used by logomaker.Logo(). See
             `Color Schemes <https://logomaker.readthedocs.io/en/latest/examples.html#color-schemes>`_ for accepted values.
-            Default is "chemistry".
+            Use "memprotmd" for the MemProtMD amino-acid palette.
     ylabel : str, optional, default=None
             y axis label. Default is "Interactions".
     fn : str, optional, default=None
@@ -211,7 +228,11 @@ def plot_residue_data_logo(residue_index, logos, interactions, gap=1000, letter_
             if np.sum(interaction_selected) > 0:
                 df = pd.DataFrame({"Resid": resi_selected, "Resn": logos_selected, "Data": interaction_selected})
                 matrix = df.pivot(index="Resid", columns='Resn', values="Data").fillna(0)
-                logomaker.Logo(matrix, color_scheme=color_scheme, ax=ax)
+                scheme = color_scheme
+                if isinstance(scheme, str) and scheme == "memprotmd":
+                    scheme = {letter: _MEMPROTMD_COLORS.get(letter.upper(), _MEMPROTMD_INK)
+                              for letter in matrix.columns}
+                logomaker.Logo(matrix, color_scheme=scheme, ax=ax)
             if ax_idx == (n_rows - 1):
                 ax.set_xlabel("Residue Index", fontsize=8, weight="bold")
             ax.xaxis.set_major_locator(MultipleLocator(20))

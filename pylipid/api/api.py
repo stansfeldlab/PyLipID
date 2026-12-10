@@ -1963,8 +1963,9 @@ class LipidInteraction:
         letter_map : dict or None, optional, default=None
             A python dictionary that maps the residue names to single letters.
 
-        color_scheme : str, optional, default="chemistry"
-            Logomaker color schemes. The default is 'chemistry'.
+        color_scheme : str or dict, optional, default="chemistry"
+            Logomaker colour scheme or a mapping from letters to colours.
+            Use "memprotmd" for the MemProtMD amino-acid palette.
 
         save_dir : str, default=None
             The directory for saving the figures. By default, figures are saved in the directory of Figures_{lipid}

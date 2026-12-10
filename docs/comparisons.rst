@@ -4,6 +4,17 @@ Comparing repeats and lipid atom groups
 The interactive example in the :doc:`gallery` shows these comparisons
 on a shared sequence from the two bundled cholesterol trajectories.
 
+Sequence-logo colours
+---------------------
+
+Use the MemProtMD amino-acid palette for sequence logos:
+
+.. code-block:: python
+
+   analysis.plot_logo("Occupancy", color_scheme="memprotmd")
+
+Colour identifies the amino-acid group. Letter height shows occupancy.
+
 Repeat-level occupancy
 ----------------------
 
