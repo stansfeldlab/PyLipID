@@ -2,6 +2,8 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="504pt" viewBox="0 0 576 504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <!-- Label outlines from Roboto Regular, Apache-2.0. -->
+ <defs><path id="roboto-37" d="M105 1176Q105 1307 188.5 1392.0Q272 1477 403 1477Q536 1477 618.5 1391.5Q701 1306 701 1170V1099Q701 967 617.5 883.5Q534 800 405 800Q275 800 190.0 883.5Q105 967 105 1106ZM243 1099Q243 1021 287.0 970.5Q331 920 405 920Q476 920 519.5 969.0Q563 1018 563 1103V1176Q563 1254 520.0 1305.0Q477 1356 403.0 1356.0Q329 1356 286.0 1305.0Q243 1254 243 1172ZM814 357Q814 488 897.5 572.5Q981 657 1112.0 657.0Q1243 657 1327.0 573.0Q1411 489 1411 350V279Q1411 148 1327.5 63.5Q1244 -21 1114.0 -21.0Q984 -21 899.0 62.5Q814 146 814 285ZM952 279Q952 200 996.0 149.5Q1040 99 1114 99Q1186 99 1229.0 148.5Q1272 198 1272 283V357Q1272 436 1228.5 486.0Q1185 536 1112 536Q1041 536 996.5 486.5Q952 437 952 353ZM447 110 342 176 1053 1314 1158 1248Z"/><path id="roboto-40" d="M133 591Q133 817 193.5 1025.0Q254 1233 374.0 1403.0Q494 1573 623 1643L661 1521Q515 1409 421.5 1179.0Q328 949 319 664L318 579Q318 193 459 -91Q544 -261 661 -357L623 -470Q490 -396 369 -222Q133 118 133 591Z"/><path id="roboto-41" d="M567 581Q567 358 508.5 153.5Q450 -51 329.5 -224.0Q209 -397 77 -470L38 -357Q192 -239 285.5 9.5Q379 258 381 561V593Q381 803 337.0 983.5Q293 1164 214.5 1307.0Q136 1450 38 1530L77 1643Q209 1570 328.5 1399.0Q448 1228 507.5 1022.0Q567 816 567 581Z"/><path id="roboto-48" d="M1034 621Q1034 296 923.0 138.0Q812 -20 576 -20Q343 -20 231.0 134.5Q119 289 115 596V843Q115 1164 226.0 1320.0Q337 1476 574 1476Q809 1476 920.0 1325.5Q1031 1175 1034 861ZM849 874Q849 1109 783.0 1216.5Q717 1324 574 1324Q432 1324 367.0 1217.0Q302 1110 300 888V592Q300 356 368.5 243.5Q437 131 576 131Q713 131 779.5 237.0Q846 343 849 571Z"/><path id="roboto-49" d="M729 0H543V1233L170 1096V1264L700 1463H729Z"/><path id="roboto-50" d="M1075 0H121V133L625 693Q737 820 779.5 899.5Q822 979 822 1064Q822 1178 753.0 1251.0Q684 1324 569 1324Q431 1324 354.5 1245.5Q278 1167 278 1027H93Q93 1228 222.5 1352.0Q352 1476 569 1476Q772 1476 890.0 1369.5Q1008 1263 1008 1086Q1008 871 734 574L344 151H1075Z"/><path id="roboto-51" d="M390 818H529Q660 820 735.0 887.0Q810 954 810 1068Q810 1324 555 1324Q435 1324 363.5 1255.5Q292 1187 292 1074H107Q107 1247 233.5 1361.5Q360 1476 555 1476Q761 1476 878.0 1367.0Q995 1258 995 1064Q995 969 933.5 880.0Q872 791 766 747Q886 709 951.5 621.0Q1017 533 1017 406Q1017 210 889.0 95.0Q761 -20 556.0 -20.0Q351 -20 222.5 91.0Q94 202 94 384H280Q280 269 355.0 200.0Q430 131 556 131Q690 131 761.0 201.0Q832 271 832 402Q832 529 754.0 597.0Q676 665 529 667H390Z"/><path id="roboto-52" d="M902 489H1104V338H902V0H716V338H53V447L705 1456H902ZM263 489H716V1203L694 1163Z"/><path id="roboto-53" d="M206 730 280 1456H1026V1285H437L393 888Q500 951 636 951Q835 951 952.0 819.5Q1069 688 1069 464Q1069 239 947.5 109.5Q826 -20 608 -20Q415 -20 293.0 87.0Q171 194 154 383H329Q346 258 418.0 194.5Q490 131 608 131Q737 131 810.5 219.0Q884 307 884 462Q884 608 804.5 696.5Q725 785 593 785Q472 785 403 732L354 692Z"/><path id="roboto-54" d="M847 1457V1300H813Q597 1296 469.0 1172.0Q341 1048 321 823Q436 955 635 955Q825 955 938.5 821.0Q1052 687 1052 475Q1052 250 929.5 115.0Q807 -20 601 -20Q392 -20 262.0 140.5Q132 301 132 554V625Q132 1027 303.5 1239.5Q475 1452 814 1457ZM604 801Q509 801 429.0 744.0Q349 687 318 601V533Q318 353 399.0 243.0Q480 133 601 133Q726 133 797.5 225.0Q869 317 869 466Q869 616 796.5 708.5Q724 801 604 801Z"/><path id="roboto-55" d="M1061 1352 458 0H264L865 1304H77V1456H1061Z"/><path id="roboto-65" d="M973 380H363L226 0H28L584 1456H752L1309 0H1112ZM421 538H916L668 1219Z"/><path id="roboto-67" d="M1240 462Q1213 231 1069.5 105.5Q926 -20 688 -20Q430 -20 274.5 165.0Q119 350 119 660V800Q119 1003 191.5 1157.0Q264 1311 397.0 1393.5Q530 1476 705 1476Q937 1476 1077.0 1346.5Q1217 1217 1240 988H1047Q1022 1162 938.5 1240.0Q855 1318 705 1318Q521 1318 416.5 1182.0Q312 1046 312 795V654Q312 417 411.0 277.0Q510 137 688 137Q848 137 933.5 209.5Q1019 282 1047 462Z"/><path id="roboto-68" d="M169 0V1456H580Q770 1456 916.0 1372.0Q1062 1288 1141.5 1133.0Q1221 978 1222 777V684Q1222 478 1142.5 323.0Q1063 168 915.5 85.0Q768 2 572 0ZM361 1298V157H563Q785 157 908.5 295.0Q1032 433 1032 688V773Q1032 1021 915.5 1158.5Q799 1296 585 1298Z"/><path id="roboto-69" d="M992 673H361V157H1094V0H169V1456H1084V1298H361V830H992Z"/><path id="roboto-70" d="M972 643H361V0H169V1456H1071V1298H361V800H972Z"/><path id="roboto-71" d="M1244 191Q1170 85 1037.5 32.5Q905 -20 729 -20Q551 -20 413.0 63.5Q275 147 199.5 301.0Q124 455 122 658V785Q122 1114 275.5 1295.0Q429 1476 707 1476Q935 1476 1074.0 1359.5Q1213 1243 1244 1029H1052Q998 1318 708 1318Q515 1318 415.5 1182.5Q316 1047 315 790V671Q315 426 427.0 281.5Q539 137 730 137Q838 137 919.0 161.0Q1000 185 1053 242V569H716V725H1244Z"/><path id="roboto-72" d="M1288 0H1095V673H361V0H169V1456H361V830H1095V1456H1288Z"/><path id="roboto-73" d="M375 0H183V1456H375Z"/><path id="roboto-75" d="M539 677 361 492V0H169V1456H361V736L1008 1456H1240L667 813L1285 0H1055Z"/><path id="roboto-76" d="M362 157H1052V0H169V1456H362Z"/><path id="roboto-77" d="M417 1456 893 268 1369 1456H1618V0H1426V567L1444 1179L966 0H819L342 1176L361 567V0H169V1456Z"/><path id="roboto-78" d="M1288 0H1095L362 1122V0H169V1456H362L1097 329V1456H1288Z"/><path id="roboto-80" d="M361 570V0H169V1456H706Q945 1456 1080.5 1334.0Q1216 1212 1216 1011Q1216 799 1083.5 684.5Q951 570 704 570ZM361 727H706Q860 727 942.0 799.5Q1024 872 1024 1009Q1024 1139 942.0 1217.0Q860 1295 717 1298H361Z"/><path id="roboto-81" d="M1281 681Q1281 470 1214.0 317.5Q1147 165 1026 79L1286 -125L1155 -246L848 -2Q776 -20 696 -20Q524 -20 391.0 64.5Q258 149 184.5 305.5Q111 462 109 668V773Q109 983 182.0 1144.0Q255 1305 388.5 1390.5Q522 1476 694 1476Q870 1476 1003.5 1391.0Q1137 1306 1209.0 1146.5Q1281 987 1281 774ZM1089 775Q1089 1032 986.5 1171.5Q884 1311 694 1311Q513 1311 408.5 1172.5Q304 1034 301 788V681Q301 431 405.5 287.0Q510 143 696.0 143.0Q882 143 984.0 278.5Q1086 414 1089 667Z"/><path id="roboto-82" d="M703 589H361V0H168V1456H650Q896 1456 1028.5 1344.0Q1161 1232 1161 1018Q1161 882 1087.5 781.0Q1014 680 883 630L1225 12V0H1019ZM361 746H656Q799 746 883.5 820.0Q968 894 968 1018Q968 1153 887.5 1225.0Q807 1297 655 1298H361Z"/><path id="roboto-83" d="M598 649Q351 720 238.5 823.5Q126 927 126 1079Q126 1251 263.5 1363.5Q401 1476 621 1476Q771 1476 888.5 1418.0Q1006 1360 1070.5 1258.0Q1135 1156 1135 1035H942Q942 1167 858.0 1242.5Q774 1318 621 1318Q479 1318 399.5 1255.5Q320 1193 320 1082Q320 993 395.5 931.5Q471 870 652.5 819.0Q834 768 936.5 706.5Q1039 645 1088.5 563.0Q1138 481 1138 370Q1138 193 1000.0 86.5Q862 -20 631 -20Q481 -20 351.0 37.5Q221 95 150.5 195.0Q80 295 80 422H273Q273 290 370.5 213.5Q468 137 631 137Q783 137 864.0 199.0Q945 261 945.0 368.0Q945 475 870.0 533.5Q795 592 598 649Z"/><path id="roboto-84" d="M1175 1298H707V0H516V1298H49V1456H1175Z"/><path id="roboto-86" d="M651 255 1067 1456H1277L737 0H567L28 1456H237Z"/><path id="roboto-87" d="M483 459 511 267 552 440 840 1456H1002L1283 440L1323 264L1354 460L1580 1456H1773L1420 0H1245L945 1061L922 1172L899 1061L588 0H413L61 1456H253Z"/><path id="roboto-89" d="M613 725 993 1456H1211L709 543V0H517V543L15 1456H235Z"/><path id="roboto-97" d="M808 0Q792 32 782 114Q653 -20 474 -20Q314 -20 211.5 70.5Q109 161 109 300Q109 469 237.5 562.5Q366 656 599 656H779V741Q779 838 721.0 895.5Q663 953 550 953Q451 953 384.0 903.0Q317 853 317 782H131Q131 863 188.5 938.5Q246 1014 344.5 1058.0Q443 1102 561 1102Q748 1102 854.0 1008.5Q960 915 964 751V253Q964 104 1002 16V0ZM501 141Q588 141 666.0 186.0Q744 231 779 303V525H634Q294 525 294 326Q294 239 352.0 190.0Q410 141 501 141Z"/><path id="roboto-99" d="M574 131Q673 131 747.0 191.0Q821 251 829 341H1004Q999 248 940.0 164.0Q881 80 782.5 30.0Q684 -20 574 -20Q353 -20 222.5 127.5Q92 275 92 531V562Q92 720 150.0 843.0Q208 966 316.5 1034.0Q425 1102 573 1102Q755 1102 875.5 993.0Q996 884 1004 710H829Q821 815 749.5 882.5Q678 950 573 950Q432 950 354.5 848.5Q277 747 277 555V520Q277 333 354.0 232.0Q431 131 574 131Z"/><path id="roboto-101" d="M589 -20Q369 -20 231.0 124.5Q93 269 93 511V545Q93 706 154.5 832.5Q216 959 326.5 1030.5Q437 1102 566 1102Q777 1102 894.0 963.0Q1011 824 1011 565V488H278Q282 328 371.5 229.5Q461 131 599 131Q697 131 765.0 171.0Q833 211 884 277L997 189Q861 -20 589 -20ZM566 950Q454 950 378.0 868.5Q302 787 284 640H826V654Q818 795 750.0 872.5Q682 950 566 950Z"/><path id="roboto-104" d="M325 951Q448 1102 645 1102Q988 1102 991 715V0H806V716Q805 833 752.5 889.0Q700 945 589 945Q499 945 431.0 897.0Q363 849 325 771V0H140V1536H325Z"/><path id="roboto-108" d="M341 0H156V1536H341Z"/><path id="roboto-110" d="M315 1082 321 946Q445 1102 645 1102Q988 1102 991 715V0H806V716Q805 833 752.5 889.0Q700 945 589 945Q499 945 431.0 897.0Q363 849 325 771V0H140V1082Z"/><path id="roboto-111" d="M91 551Q91 710 153.5 837.0Q216 964 327.5 1033.0Q439 1102 582 1102Q803 1102 939.5 949.0Q1076 796 1076 542V529Q1076 371 1015.5 245.5Q955 120 842.5 50.0Q730 -20 584 -20Q364 -20 227.5 133.0Q91 286 91 538ZM277 529Q277 349 360.5 240.0Q444 131 584 131Q725 131 808.0 241.5Q891 352 891 551Q891 729 806.5 839.5Q722 950 582 950Q445 950 361.0 841.0Q277 732 277 529Z"/><path id="roboto-112" d="M1054 529Q1054 282 941.0 131.0Q828 -20 635 -20Q438 -20 325 105V-416H140V1082H309L318 962Q431 1102 632 1102Q827 1102 940.5 955.0Q1054 808 1054 546ZM869 550Q869 733 791.0 839.0Q713 945 577 945Q409 945 325 796V279Q408 131 579 131Q712 131 790.5 236.5Q869 342 869 550Z"/><path id="roboto-114" d="M663 916Q621 923 572 923Q390 923 325 768V0H140V1082H320L323 957Q414 1102 581 1102Q635 1102 663 1088Z"/><path id="roboto-115" d="M770 287Q770 362 713.5 403.5Q657 445 516.5 475.0Q376 505 293.5 547.0Q211 589 171.5 647.0Q132 705 132 785Q132 918 244.5 1010.0Q357 1102 532 1102Q716 1102 830.5 1007.0Q945 912 945 764H759Q759 840 694.5 895.0Q630 950 532 950Q431 950 374.0 906.0Q317 862 317 791Q317 724 370.0 690.0Q423 656 561.5 625.0Q700 594 786.0 551.0Q872 508 913.5 447.5Q955 387 955 300Q955 155 839.0 67.5Q723 -20 538 -20Q408 -20 308.0 26.0Q208 72 151.5 154.5Q95 237 95 333H280Q285 240 354.5 185.5Q424 131 538 131Q643 131 706.5 173.5Q770 216 770 287Z"/><path id="roboto-116" d="M391 1344V1082H593V939H391V268Q391 203 418.0 170.5Q445 138 510 138Q542 138 598 150V0Q525 -20 456 -20Q332 -20 269.0 55.0Q206 130 206 268V939H9V1082H206V1344Z"/><path id="roboto-117" d="M808 107Q700 -20 491 -20Q318 -20 227.5 80.5Q137 181 136 378V1082H321V383Q321 137 521 137Q733 137 803 295V1082H988V0H812Z"/><path id="roboto-121" d="M494 271 746 1082H944L509 -167Q408 -437 188 -437L153 -434L84 -421V-271L134 -275Q228 -275 280.5 -237.0Q333 -199 367 -98L408 12L22 1082H224Z"/></defs>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -894,610 +896,610 @@ z
     </g>
    </g>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="350.153724" y="66.41042" transform="rotate(-0 350.153724 66.41042)">TM1</text>
+    <g role="img" aria-label="TM1" fill="#162e4d" stroke="#162e4d" stroke-width="80" stroke-linejoin="round" transform="translate(338.98185 67.47542) scale(0.00537109 -0.00537109)"><use xlink:href="#roboto-84" x="0"/><use xlink:href="#roboto-77" x="1222"/><use xlink:href="#roboto-49" x="3010"/></g>
    </g>
    <g id="text_2">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="389.417953" y="91.734664" transform="rotate(-0 389.417953 91.734664)">G</text>
+    <g role="img" aria-label="G" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(387.13609 92.48016) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-71" x="0"/></g>
    </g>
    <g id="text_3">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="318.014392" y="99.13365" transform="rotate(-0 318.014392 99.13365)">S</text>
+    <g role="img" aria-label="S" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(316.02697 99.87915) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-83" x="0"/></g>
    </g>
    <g id="text_4">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="323.056677" y="28.609802" transform="rotate(-0 323.056677 28.609802)">S</text>
+    <g role="img" aria-label="S" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(321.06925 29.35530) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-83" x="0"/></g>
    </g>
    <g id="text_5">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="390.582373" y="45.565156" transform="rotate(-0 390.582373 45.565156)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(388.45100 46.31066) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_6">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="362.594191" y="108.130105" transform="rotate(-0 362.594191 108.130105)">Y</text>
+    <g role="img" aria-label="Y" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(360.58223 108.87561) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-89" x="0"/></g>
    </g>
    <g id="text_7">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="306.739817" y="70.303538" transform="rotate(-0 306.739817 70.303538)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(305.82871 71.04904) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_8">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="352.942869" y="22.648224" transform="rotate(-0 352.942869 22.648224)">T</text>
+    <g role="img" aria-label="T" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(350.94399 23.39372) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-84" x="0"/></g>
    </g>
    <g id="text_9">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="391.210867" y="75.552322" transform="rotate(-0 391.210867 75.552322)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(389.07949 76.29782) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_10">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="333.435543" y="103.573191" transform="rotate(-0 333.435543 103.573191)">E</text>
+    <g role="img" aria-label="E" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(331.53154 104.31869) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-69" x="0"/></g>
    </g>
    <g id="text_11">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="316.176252" y="42.848489" transform="rotate(-0 316.176252 42.848489)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(314.37366 43.59399) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_12">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="377.899909" y="36.514469" transform="rotate(-0 377.899909 36.514469)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(375.71456 37.25997) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_13">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="373.489735" y="97.320543" transform="rotate(-0 373.489735 97.320543)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(372.57863 98.06604) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_14">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="315.424414" y="82.67517" transform="rotate(-0 315.424414 82.67517)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(313.23906 83.42067) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_15">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="339.494931" y="29.025748" transform="rotate(-0 339.494931 29.025748)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(337.36356 29.77125) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_16">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="387.249521" y="61.446004" transform="rotate(-0 387.249521 61.446004)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(385.44693 62.19150) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_17">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="347.777159" y="102.063383" transform="rotate(-0 347.777159 102.063383)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(345.59181 102.80888) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_18">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="315.271402" y="57.009845" transform="rotate(-0 315.271402 57.009845)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(314.36029 57.75534) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_19">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="364.31483" y="33.300439" transform="rotate(-0 364.31483 33.300439)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(362.51224 34.04594) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_20">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="378.844436" y="84.677225" transform="rotate(-0 378.844436 84.677225)">G</text>
+    <g role="img" aria-label="G" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(376.56258 85.42273) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-71" x="0"/></g>
    </g>
    <g id="text_21">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="326.800684" y="89.94628" transform="rotate(-0 326.800684 89.94628)">N</text>
+    <g role="img" aria-label="N" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(324.41250 90.69178) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-78" x="0"/></g>
    </g>
    <g id="text_22">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="330.578747" y="38.85798" transform="rotate(-0 330.578747 38.85798)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(328.44737 39.60348) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_23">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="379.183694" y="51.193371" transform="rotate(-0 379.183694 51.193371)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(377.38111 51.93887) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_24">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="359.030841" y="95.927268" transform="rotate(-0 359.030841 95.927268)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(356.89947 96.67277) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_25">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="319.376035" y="68.913323" transform="rotate(-0 319.376035 68.913323)">C</text>
+    <g role="img" aria-label="C" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(317.19559 69.65882) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-67" x="0"/></g>
    </g>
    <g id="text_26">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="352.117707" y="35.333878" transform="rotate(-0 352.117707 35.333878)">W</text>
+    <g role="img" aria-label="W" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(349.14556 36.07938) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-87" x="0"/></g>
    </g>
    <g id="text_27">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="378.861225" y="72.536855" transform="rotate(-0 378.861225 72.536855)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(376.67587 73.28236) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_28">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="338.549691" y="91.934798" transform="rotate(-0 338.549691 91.934798)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(336.41832 92.68030) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_29">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="326.749769" y="49.905928" transform="rotate(-0 326.749769 49.905928)">W</text>
+    <g role="img" aria-label="W" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(323.77763 50.65143) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-87" x="0"/></g>
    </g>
    <g id="text_30">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="265.269236" y="141.210215" transform="rotate(-0 265.269236 141.210215)">TM2</text>
+    <g role="img" aria-label="TM2" fill="#162e4d" stroke="#162e4d" stroke-width="80" stroke-linejoin="round" transform="translate(254.09736 142.27522) scale(0.00537109 -0.00537109)"><use xlink:href="#roboto-84" x="0"/><use xlink:href="#roboto-77" x="1222"/><use xlink:href="#roboto-50" x="3010"/></g>
    </g>
    <g id="text_31">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="291.60613" y="179.504532" transform="rotate(-0 291.60613 179.504532)">T</text>
+    <g role="img" aria-label="T" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(289.60725 180.25003) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-84" x="0"/></g>
    </g>
    <g id="text_32">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="298.769412" y="108.076939" transform="rotate(-0 298.769412 108.076939)">N</text>
+    <g role="img" aria-label="N" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(296.38123 108.82244) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-78" x="0"/></g>
    </g>
    <g id="text_33">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="228.26259" y="113.351957" transform="rotate(-0 228.26259 113.351957)">Y</text>
+    <g role="img" aria-label="Y" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(226.25063 114.09746) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-89" x="0"/></g>
    </g>
    <g id="text_34">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="245.440717" y="180.821325" transform="rotate(-0 245.440717 180.821325)">F</text>
+    <g role="img" aria-label="F" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(243.58906 181.56682) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_35">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="307.912951" y="152.626803" transform="rotate(-0 307.912951 152.626803)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(305.78158 153.37230) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_36">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="269.902246" y="96.897578" transform="rotate(-0 269.902246 96.897578)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(267.77087 97.64308) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_37">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="222.399683" y="143.257663" transform="rotate(-0 222.399683 143.257663)">S</text>
+    <g role="img" aria-label="S" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(220.41226 144.00316) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-83" x="0"/></g>
    </g>
    <g id="text_38">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="275.429794" y="181.350844" transform="rotate(-0 275.429794 181.350844)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(273.62721 182.09634) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_39">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="303.259826" y="123.483354" transform="rotate(-0 303.259826 123.483354)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(301.07447 124.22885) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_40">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="242.478491" y="106.424576" transform="rotate(-0 242.478491 106.424576)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(240.29314 107.17008) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_41">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="236.348221" y="168.168802" transform="rotate(-0 236.348221 168.168802)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(234.16287 168.91430) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_42">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="297.139409" y="163.557965" transform="rotate(-0 297.139409 163.557965)">D</text>
+    <g role="img" aria-label="D" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(294.94261 164.30346) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-68" x="0"/></g>
    </g>
    <g id="text_43">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="282.302474" y="105.541295" transform="rotate(-0 282.302474 105.541295)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(281.39137 106.28680) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_44">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="228.732787" y="129.788749" transform="rotate(-0 228.732787 129.788749)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(226.54744 130.53425) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_45">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="261.310478" y="177.436078" transform="rotate(-0 261.310478 177.436078)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(259.17911 178.18158) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_46">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="301.79736" y="137.829875" transform="rotate(-0 301.79736 137.829875)">G</text>
+    <g role="img" aria-label="G" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(299.51550 138.57537) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-71" x="0"/></g>
    </g>
    <g id="text_47">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="256.636784" y="105.472991" transform="rotate(-0 256.636784 105.472991)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(254.50541 106.21849) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_48">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="233.089372" y="154.594404" transform="rotate(-0 233.089372 154.594404)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(231.28678 155.33990) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_49">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="284.513833" y="168.954365" transform="rotate(-0 284.513833 168.954365)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(282.32848 169.69986) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_50">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="289.611091" y="116.893506" transform="rotate(-0 289.611091 116.893506)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(288.69998 117.63901) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_51">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="238.535539" y="120.840162" transform="rotate(-0 238.535539 120.840162)">P</text>
+    <g role="img" aria-label="P" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(236.42216 121.58566) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-80" x="0"/></g>
    </g>
    <g id="text_52">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="251.03128" y="169.404132" transform="rotate(-0 251.03128 169.404132)">F</text>
+    <g role="img" aria-label="F" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(249.17962 170.14963) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_53">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="295.69842" y="149.103747" transform="rotate(-0 295.69842 149.103747)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(293.51307 149.84925) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_54">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="268.553744" y="109.538316" transform="rotate(-0 268.553744 109.538316)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(267.64264 110.28382) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_55">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="235.082544" y="142.390636" transform="rotate(-0 235.082544 142.390636)">T</text>
+    <g role="img" aria-label="T" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(233.08367 143.13614) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-84" x="0"/></g>
    </g>
    <g id="text_56">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="272.373584" y="169.011222" transform="rotate(-0 272.373584 169.011222)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(271.46248 169.75672) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_57">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="283.639055" y="250.898684" transform="rotate(-0 283.639055 250.898684)">TM3</text>
+    <g role="img" aria-label="TM3" fill="#162e4d" stroke="#162e4d" stroke-width="80" stroke-linejoin="round" transform="translate(272.46718 251.96368) scale(0.00537109 -0.00537109)"><use xlink:href="#roboto-84" x="0"/><use xlink:href="#roboto-77" x="1222"/><use xlink:href="#roboto-51" x="3010"/></g>
    </g>
    <g id="text_58">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="320.761842" y="279.177249" transform="rotate(-0 320.761842 279.177249)">C</text>
+    <g role="img" aria-label="C" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(318.58140 279.92275) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-67" x="0"/></g>
    </g>
    <g id="text_59">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="249.000107" y="281.039217" transform="rotate(-0 249.000107 281.039217)">H</text>
+    <g role="img" aria-label="H" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(246.61192 281.78472) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-72" x="0"/></g>
    </g>
    <g id="text_60">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="259.4743" y="211.115479" transform="rotate(-0 259.4743 211.115479)">G</text>
+    <g role="img" aria-label="G" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(257.19244 211.86098) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-71" x="0"/></g>
    </g>
    <g id="text_61">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="325.488725" y="233.235591" transform="rotate(-0 325.488725 233.235591)">C</text>
+    <g role="img" aria-label="C" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(323.30828 233.98109) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-67" x="0"/></g>
    </g>
    <g id="text_62">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="292.75189" y="293.451958" transform="rotate(-0 292.75189 293.451958)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(290.94930 294.19746) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_63">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="239.985929" y="251.424423" transform="rotate(-0 239.985929 251.424423)">F</text>
+    <g role="img" aria-label="F" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(238.13427 252.16992) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_64">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="289.731665" y="207.479996" transform="rotate(-0 289.731665 207.479996)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(288.82056 208.22550) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_65">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="323.799256" y="263.181724" transform="rotate(-0 323.799256 263.181724)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(321.61390 263.92722) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_66">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="264.032301" y="286.656563" transform="rotate(-0 264.032301 286.656563)">C</text>
+    <g role="img" aria-label="C" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(261.85186 287.40206) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-67" x="0"/></g>
    </g>
    <g id="text_67">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="251.514691" y="224.780219" transform="rotate(-0 251.514691 224.780219)">F</text>
+    <g role="img" aria-label="F" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(249.66303 225.52572) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_68">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="313.543183" y="223.232399" transform="rotate(-0 313.543183 223.232399)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(311.41181 223.97790) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_69">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="304.449774" y="283.516212" transform="rotate(-0 304.449774 283.516212)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(302.64719 284.26171) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_70">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="247.68905" y="264.429863" transform="rotate(-0 247.68905 264.429863)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(245.55768 265.17536) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_71">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="275.831325" y="212.799806" transform="rotate(-0 275.831325 212.799806)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(274.02874 213.54531) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_72">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="320.939258" y="248.811584" transform="rotate(-0 320.939258 248.811584)">T</text>
+    <g role="img" aria-label="T" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(318.94038 249.55708) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-84" x="0"/></g>
    </g>
    <g id="text_73">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="278.447687" y="286.258952" transform="rotate(-0 278.447687 286.258952)">Q</text>
+    <g role="img" aria-label="Q" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(276.14456 287.00445) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-81" x="0"/></g>
    </g>
    <g id="text_74">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="249.518778" y="238.829385" transform="rotate(-0 249.518778 238.829385)">S</text>
+    <g role="img" aria-label="S" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(247.53135 239.57488) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-83" x="0"/></g>
    </g>
    <g id="text_75">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="300.246923" y="218.978715" transform="rotate(-0 300.246923 218.978715)">S</text>
+    <g role="img" aria-label="S" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(298.25950 219.72421) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-83" x="0"/></g>
    </g>
    <g id="text_76">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="310.764997" y="271.324237" transform="rotate(-0 310.764997 271.324237)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(309.85389 272.06974) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_77">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="258.469747" y="272.557908" transform="rotate(-0 258.469747 272.557908)">F</text>
+    <g role="img" aria-label="F" fill="#ffffff" stroke="#ffffff" stroke-width="62" stroke-linejoin="round" transform="translate(256.61809 273.30341) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_78">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="266.182373" y="221.914019" transform="rotate(-0 266.182373 221.914019)">S</text>
+    <g role="img" aria-label="S" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(264.19495 222.65952) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-83" x="0"/></g>
    </g>
    <g id="text_79">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="313.689395" y="237.966607" transform="rotate(-0 313.689395 237.966607)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(311.88681 238.71211) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_80">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="290.141681" y="281.010354" transform="rotate(-0 290.141681 281.010354)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(288.33909 281.75585) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_81">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="252.691775" y="251.014331" transform="rotate(-0 252.691775 251.014331)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(250.50642 251.75983) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_82">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="287.92918" y="220.064024" transform="rotate(-0 287.92918 220.064024)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(287.01807 220.80952) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_83">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="311.719407" y="259.221429" transform="rotate(-0 311.719407 259.221429)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(309.53406 259.96693) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_84">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="270.030074" y="275.447931" transform="rotate(-0 270.030074 275.447931)">I</text>
+    <g role="img" aria-label="I" fill="#ffffff" stroke="#ffffff" stroke-width="62" stroke-linejoin="round" transform="translate(269.11897 276.19343) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_85">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="261.511536" y="232.63323" transform="rotate(-0 261.511536 232.63323)">D</text>
+    <g role="img" aria-label="D" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(259.31473 233.37873) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-68" x="0"/></g>
    </g>
    <g id="text_86">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="304.073542" y="231.713708" transform="rotate(-0 304.073542 231.713708)">R</text>
+    <g role="img" aria-label="R" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(302.01087 232.45921) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-82" x="0"/></g>
    </g>
    <g id="text_87">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="297.7417" y="272.717673" transform="rotate(-0 297.7417 272.717673)">Y</text>
+    <g role="img" aria-label="Y" fill="#ffffff" stroke="#ffffff" stroke-width="62" stroke-linejoin="round" transform="translate(295.72974 273.46317) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-89" x="0"/></g>
    </g>
    <g id="text_88">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="259.48838" y="259.698847" transform="rotate(-0 259.48838 259.698847)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(258.57727 260.44435) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_89">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="278.441534" y="225.24141" transform="rotate(-0 278.441534 225.24141)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(276.25618 225.98691) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_90">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="308.233412" y="249.221677" transform="rotate(-0 308.233412 249.221677)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(307.32230 249.96718) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_91">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="280.250172" y="273.674924" transform="rotate(-0 280.250172 273.674924)">R</text>
+    <g role="img" aria-label="R" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(278.18750 274.42042) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-82" x="0"/></g>
    </g>
    <g id="text_92">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="174.837637" y="235.828621" transform="rotate(-0 174.837637 235.828621)">TM4</text>
+    <g role="img" aria-label="TM4" fill="#162e4d" stroke="#162e4d" stroke-width="80" stroke-linejoin="round" transform="translate(163.66576 236.89362) scale(0.00537109 -0.00537109)"><use xlink:href="#roboto-84" x="0"/><use xlink:href="#roboto-77" x="1222"/><use xlink:href="#roboto-52" x="3010"/></g>
    </g>
    <g id="text_93">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="209.997738" y="203.444984" transform="rotate(-0 209.997738 203.444984)">G</text>
+    <g role="img" aria-label="G" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(207.71588 204.19048) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-71" x="0"/></g>
    </g>
    <g id="text_94">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="138.265728" y="206.225662" transform="rotate(-0 138.265728 206.225662)">T</text>
+    <g role="img" aria-label="T" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(136.26685 206.97116) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-84" x="0"/></g>
    </g>
    <g id="text_95">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="153.237957" y="275.326097" transform="rotate(-0 153.237957 275.326097)">R</text>
+    <g role="img" aria-label="R" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(151.17529 276.07160) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-82" x="0"/></g>
    </g>
    <g id="text_96">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="217.684452" y="248.985008" transform="rotate(-0 217.684452 248.985008)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(215.49910 249.73051) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_97">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="181.123635" y="191.010722" transform="rotate(-0 181.123635 191.010722)">K</text>
+    <g role="img" aria-label="K" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(179.02334 191.75622) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-75" x="0"/></g>
    </g>
    <g id="text_98">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="131.184733" y="236.361204" transform="rotate(-0 131.184733 236.361204)">G</text>
+    <g role="img" aria-label="G" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(128.90287 237.10670) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-71" x="0"/></g>
    </g>
    <g id="text_99">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="183.667043" y="276.99811" transform="rotate(-0 183.667043 276.99811)">I</text>
+    <g role="img" aria-label="I" fill="#ffffff" stroke="#ffffff" stroke-width="62" stroke-linejoin="round" transform="translate(182.75593 277.74361) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_100">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="214.062768" y="219.210714" transform="rotate(-0 214.062768 219.210714)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(213.15166 219.95621) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_101">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="152.903372" y="199.648368" transform="rotate(-0 152.903372 199.648368)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(150.71802 200.39387) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_102">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="144.411692" y="262.204454" transform="rotate(-0 144.411692 262.204454)">I</text>
+    <g role="img" aria-label="I" fill="#ffffff" stroke="#ffffff" stroke-width="62" stroke-linejoin="round" transform="translate(143.50058 262.94995) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_103">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="206.410509" y="259.739451" transform="rotate(-0 206.410509 259.739451)">C</text>
+    <g role="img" aria-label="C" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(204.23006 260.48495) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-67" x="0"/></g>
    </g>
    <g id="text_104">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="193.43931" y="200.169524" transform="rotate(-0 193.43931 200.169524)">W</text>
+    <g role="img" aria-label="W" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(190.46717 200.91502) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-87" x="0"/></g>
    </g>
    <g id="text_105">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="138.031058" y="222.885027" transform="rotate(-0 138.031058 222.885027)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(135.89969 223.63053) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_106">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="169.451896" y="272.587959" transform="rotate(-0 169.451896 272.587959)">L</text>
+    <g role="img" aria-label="L" fill="#ffffff" stroke="#ffffff" stroke-width="62" stroke-linejoin="round" transform="translate(167.64931 273.33346) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_107">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="212.137651" y="233.735673" transform="rotate(-0 212.137651 233.735673)">S</text>
+    <g role="img" aria-label="S" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(210.15022 234.48117) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-83" x="0"/></g>
    </g>
    <g id="text_108">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="167.314312" y="199.113322" transform="rotate(-0 167.314312 199.113322)">F</text>
+    <g role="img" aria-label="F" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(165.46265 199.85882) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_109">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="141.511801" y="248.313688" transform="rotate(-0 141.511801 248.313688)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(139.32645 249.05919) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_110">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="193.41702" y="264.843723" transform="rotate(-0 193.41702 264.843723)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(192.50591 265.58922) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_111">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="200.529428" y="211.927778" transform="rotate(-0 200.529428 211.927778)">G</text>
+    <g role="img" aria-label="G" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(198.24757 212.67328) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-71" x="0"/></g>
    </g>
    <g id="text_112">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="325.811184" y="359.521552" transform="rotate(-0 325.811184 359.521552)">TM5</text>
+    <g role="img" aria-label="TM5" fill="#162e4d" stroke="#162e4d" stroke-width="80" stroke-linejoin="round" transform="translate(314.63931 360.58655) scale(0.00537109 -0.00537109)"><use xlink:href="#roboto-84" x="0"/><use xlink:href="#roboto-77" x="1222"/><use xlink:href="#roboto-53" x="3010"/></g>
    </g>
    <g id="text_113">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="279.929891" y="369.747668" transform="rotate(-0 279.929891 369.747668)">M</text>
+    <g role="img" aria-label="M" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(277.00518 370.49317) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-77" x="0"/></g>
    </g>
    <g id="text_114">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="322.882326" y="312.229828" transform="rotate(-0 322.882326 312.229828)">N</text>
+    <g role="img" aria-label="N" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(320.49414 312.97533) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-78" x="0"/></g>
    </g>
    <g id="text_115">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="371.321383" y="363.734154" transform="rotate(-0 371.321383 363.734154)">Y</text>
+    <g role="img" aria-label="Y" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(369.30942 364.47965) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-89" x="0"/></g>
    </g>
    <g id="text_116">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="313.089303" y="401.894716" transform="rotate(-0 313.089303 401.894716)">M</text>
+    <g role="img" aria-label="M" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(310.16460 402.64022) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-77" x="0"/></g>
    </g>
    <g id="text_117">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="286.053764" y="338.912252" transform="rotate(-0 286.053764 338.912252)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(283.92239 339.65775) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_118">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="351.72241" y="323.478871" transform="rotate(-0 351.72241 323.478871)">Y</text>
+    <g role="img" aria-label="Y" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(349.71045 324.22437) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-89" x="0"/></g>
    </g>
    <g id="text_119">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="355.449931" y="389.749954" transform="rotate(-0 355.449931 389.749954)">F</text>
+    <g role="img" aria-label="F" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(353.59827 390.49545) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_120">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="290.613691" y="382.033396" transform="rotate(-0 290.613691 382.033396)">N</text>
+    <g role="img" aria-label="N" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(288.22551 382.77890) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-78" x="0"/></g>
    </g>
    <g id="text_121">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="309.166411" y="320.560202" transform="rotate(-0 309.166411 320.560202)">F</text>
+    <g role="img" aria-label="F" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(307.31475 321.30570) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_122">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="365.514759" y="349.024851" transform="rotate(-0 365.514759 349.024851)">F</text>
+    <g role="img" aria-label="F" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(363.66310 349.77035) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_123">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="328.339694" y="398.703258" transform="rotate(-0 328.339694 398.703258)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(326.15434 399.44876) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_124">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="286.617741" y="354.249835" transform="rotate(-0 286.617741 354.249835)">C</text>
+    <g role="img" aria-label="C" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(284.43730 354.99534) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-67" x="0"/></g>
    </g>
    <g id="text_125">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="336.739625" y="321.479952" transform="rotate(-0 336.739625 321.479952)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(334.60825 322.22545) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_126">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="359.874701" y="375.539351" transform="rotate(-0 359.874701 375.539351)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(358.07211 376.28485) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_127">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="303.670868" y="388.681" transform="rotate(-0 303.670868 388.681)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(301.53950 389.42650) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_128">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="300.556715" y="332.128892" transform="rotate(-0 300.556715 332.128892)">P</text>
+    <g role="img" aria-label="P" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(298.44334 332.87439) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-80" x="0"/></g>
    </g>
    <g id="text_129">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="355.715122" y="338.761817" transform="rotate(-0 355.715122 338.761817)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(353.91253 339.50732) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_130">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="339.91011" y="390.892378" transform="rotate(-0 339.91011 390.892378)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(338.10752 391.63788) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_131">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="292.285325" y="366.756024" transform="rotate(-0 292.285325 366.756024)">L</text>
+    <g role="img" aria-label="L" fill="#ffffff" stroke="#ffffff" stroke-width="62" stroke-linejoin="round" transform="translate(290.48274 367.50152) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_132">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="323.683021" y="324.91705" transform="rotate(-0 323.683021 324.91705)">M</text>
+    <g role="img" aria-label="M" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(320.75831 325.66255) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-77" x="0"/></g>
    </g>
    <g id="text_133">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="358.68787" y="362.319571" transform="rotate(-0 358.68787 362.319571)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(356.88528 363.06507) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_134">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="316.676181" y="389.698774" transform="rotate(-0 316.676181 389.698774)">G</text>
+    <g role="img" aria-label="G" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(314.39432 390.44427) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-71" x="0"/></g>
    </g>
    <g id="text_135">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="297.441568" y="344.56244" transform="rotate(-0 297.441568 344.56244)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(295.31020 345.30794) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_136">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="344.180589" y="333.712523" transform="rotate(-0 344.180589 333.712523)">Y</text>
+    <g role="img" aria-label="Y" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(342.16863 334.45802) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-89" x="0"/></g>
    </g>
    <g id="text_137">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="346.681374" y="380.545656" transform="rotate(-0 346.681374 380.545656)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(344.87879 381.29116) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_138">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="301.2008" y="374.996364" transform="rotate(-0 301.2008 374.996364)">R</text>
+    <g role="img" aria-label="R" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(299.13813 375.74186) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-82" x="0"/></g>
    </g>
    <g id="text_139">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="314.258104" y="332.208436" transform="rotate(-0 314.258104 332.208436)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(313.34700 332.95394) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_140">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="353.159324" y="352.016494" transform="rotate(-0 353.159324 352.016494)">F</text>
+    <g role="img" aria-label="F" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(351.30766 352.76199) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_141">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="327.538999" y="386.016037" transform="rotate(-0 327.538999 386.016037)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(325.73641 386.76154) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_142">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="299.251254" y="355.664417" transform="rotate(-0 299.251254 355.664417)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(297.06590 356.40992) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_143">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="333.152747" y="333.675894" transform="rotate(-0 333.152747 333.675894)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(330.96740 334.42139) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_144">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="348.486897" y="369.889162" transform="rotate(-0 348.486897 369.889162)">R</text>
+    <g role="img" aria-label="R" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(346.42423 370.63466) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-82" x="0"/></g>
    </g>
    <g id="text_145">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="401.162363" y="279.848279" transform="rotate(-0 401.162363 279.848279)">TM6</text>
+    <g role="img" aria-label="TM6" fill="#162e4d" stroke="#162e4d" stroke-width="80" stroke-linejoin="round" transform="translate(389.99049 280.91328) scale(0.00537109 -0.00537109)"><use xlink:href="#roboto-84" x="0"/><use xlink:href="#roboto-77" x="1222"/><use xlink:href="#roboto-54" x="3010"/></g>
    </g>
    <g id="text_146">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="354.305696" y="284.7064" transform="rotate(-0 354.305696 284.7064)">E</text>
+    <g role="img" aria-label="E" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(352.40169 285.45190) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-69" x="0"/></g>
    </g>
    <g id="text_147">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="414.746721" y="323.437473" transform="rotate(-0 414.746721 323.437473)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(412.61535 324.18297) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_148">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="441.970874" y="258.185015" transform="rotate(-0 441.970874 258.185015)">H</text>
+    <g role="img" aria-label="H" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(439.58269 258.93052) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-72" x="0"/></g>
    </g>
    <g id="text_149">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="374.036563" y="242.949098" transform="rotate(-0 374.036563 242.949098)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(371.85121 243.69460) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_150">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="370.885684" y="311.416486" transform="rotate(-0 370.885684 311.416486)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(368.70033 312.16199) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_151">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="437.78604" y="302.761856" transform="rotate(-0 437.78604 302.761856)">K</text>
+    <g role="img" aria-label="K" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(435.68575 303.50736) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-75" x="0"/></g>
    </g>
    <g id="text_152">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="417.961865" y="239.415561" transform="rotate(-0 417.961865 239.415561)">S</text>
+    <g role="img" aria-label="S" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(415.97444 240.16106) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-83" x="0"/></g>
    </g>
    <g id="text_153">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="359.984598" y="269.44754" transform="rotate(-0 359.984598 269.44754)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(358.18201 270.19304) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_154">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="398.977003" y="320.464689" transform="rotate(-0 398.977003 320.464689)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(396.79165 321.21019) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_155">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="441.709982" y="273.996796" transform="rotate(-0 441.709982 273.996796)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(440.79887 274.74230) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_156">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="389.434859" y="240.571638" transform="rotate(-0 389.434859 240.571638)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(388.52375 241.31714) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_157">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="366.01802" y="296.86089" transform="rotate(-0 366.01802 296.86089)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(363.88665 297.60639) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_158">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="424.464162" y="309.90378" transform="rotate(-0 424.464162 309.90378)">G</text>
+    <g role="img" aria-label="G" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(422.18230 310.64928) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-71" x="0"/></g>
    </g>
    <g id="text_159">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="427.102934" y="251.161229" transform="rotate(-0 427.102934 251.161229)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(425.30035 251.90673) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_160">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="369.868599" y="258.631486" transform="rotate(-0 369.868599 258.631486)">F</text>
+    <g role="img" aria-label="F" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(368.01694 259.37699) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_161">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="386.847908" y="312.664272" transform="rotate(-0 386.847908 312.664272)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(384.66256 313.40977) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_162">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="436.147165" y="287.051213" transform="rotate(-0 436.147165 287.051213)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(434.34458 287.79671) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_163">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="403.013467" y="243.812899" transform="rotate(-0 403.013467 243.812899)">C</text>
+    <g role="img" aria-label="C" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(400.83302 244.55840) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-67" x="0"/></g>
    </g>
    <g id="text_164">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="366.92379" y="283.160311" transform="rotate(-0 366.92379 283.160311)">W</text>
+    <g role="img" aria-label="W" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(363.95165 283.90581) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-87" x="0"/></g>
    </g>
    <g id="text_165">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="411.033011" y="311.279552" transform="rotate(-0 411.033011 311.279552)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(409.23042 312.02505) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_166">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="430.642537" y="263.953506" transform="rotate(-0 430.642537 263.953506)">P</text>
+    <g role="img" aria-label="P" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(428.52916 264.69901) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-80" x="0"/></g>
    </g>
    <g id="text_167">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="381.684563" y="253.103644" transform="rotate(-0 381.684563 253.103644)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(379.88198 253.84914) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_168">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="379.557899" y="302.121358" transform="rotate(-0 379.557899 302.121358)">H</text>
+    <g role="img" aria-label="H" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(377.16972 302.86686) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-72" x="0"/></g>
    </g>
    <g id="text_169">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="427.126212" y="295.835474" transform="rotate(-0 427.126212 295.835474)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(426.21510 296.58097) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_170">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="412.99177" y="251.116196" transform="rotate(-0 412.99177 251.116196)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(412.08066 251.86170) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_171">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="372.370522" y="272.310335" transform="rotate(-0 372.370522 272.310335)">N</text>
+    <g role="img" aria-label="N" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(369.98234 273.05584) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-78" x="0"/></g>
    </g>
    <g id="text_172">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="399.645512" y="307.769816" transform="rotate(-0 399.645512 307.769816)">C</text>
+    <g role="img" aria-label="C" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(397.46507 308.51532) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-67" x="0"/></g>
    </g>
    <g id="text_173">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="429.091887" y="275.542885" transform="rotate(-0 429.091887 275.542885)">F</text>
+    <g role="img" aria-label="F" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(427.24023 276.28839) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_174">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="393.148569" y="252.72956" transform="rotate(-0 393.148569 252.72956)">T</text>
+    <g role="img" aria-label="T" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(391.14969 253.47506) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-84" x="0"/></g>
    </g>
    <g id="text_175">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="377.346356" y="291.0924" transform="rotate(-0 377.346356 291.0924)">F</text>
+    <g role="img" aria-label="F" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(375.49470 291.83790) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_176">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="416.816163" y="299.749234" transform="rotate(-0 416.816163 299.749234)">F</text>
+    <g role="img" aria-label="F" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(414.96450 300.49473) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_177">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="373.120465" y="173.822636" transform="rotate(-0 373.120465 173.822636)">TM7</text>
+    <g role="img" aria-label="TM7" fill="#162e4d" stroke="#162e4d" stroke-width="80" stroke-linejoin="round" transform="translate(361.94859 174.88764) scale(0.00537109 -0.00537109)"><use xlink:href="#roboto-84" x="0"/><use xlink:href="#roboto-77" x="1222"/><use xlink:href="#roboto-55" x="3010"/></g>
    </g>
    <g id="text_178">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="331.4207" y="150.811631" transform="rotate(-0 331.4207 150.811631)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(329.61811 151.55713) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_179">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="401.718836" y="136.272525" transform="rotate(-0 401.718836 136.272525)">W</text>
+    <g role="img" aria-label="W" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(398.74669 137.01802) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-87" x="0"/></g>
    </g>
    <g id="text_180">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="403.791258" y="206.946019" transform="rotate(-0 403.791258 206.946019)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(401.98867 207.69152) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_181">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="334.903209" y="196.864334" transform="rotate(-0 334.903209 196.864334)">M</text>
+    <g role="img" aria-label="M" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(331.97850 197.60983) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-77" x="0"/></g>
    </g>
    <g id="text_182">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="356.460501" y="131.802869" transform="rotate(-0 356.460501 131.802869)">Y</text>
+    <g role="img" aria-label="Y" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(354.44854 132.54837) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-89" x="0"/></g>
    </g>
    <g id="text_183">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="415.834352" y="163.823271" transform="rotate(-0 415.834352 163.823271)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(414.03176 164.56877) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_184">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="374.65571" y="215.881607" transform="rotate(-0 374.65571 215.881607)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(372.47036 216.62711) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_185">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="331.263542" y="167.092234" transform="rotate(-0 331.263542 167.092234)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(330.35243 167.83773) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_186">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="385.929525" y="133.405628" transform="rotate(-0 385.929525 133.405628)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(383.79815 134.15113) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_187">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="409.205537" y="192.087821" transform="rotate(-0 409.205537 192.087821)">L</text>
+    <g role="img" aria-label="L" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(407.40295 192.83332) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-76" x="0"/></g>
    </g>
    <g id="text_188">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="348.431224" y="204.594317" transform="rotate(-0 348.431224 204.594317)">S</text>
+    <g role="img" aria-label="S" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(346.44380 205.33982) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-83" x="0"/></g>
    </g>
    <g id="text_189">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="346.706738" y="143.652916" transform="rotate(-0 346.706738 143.652916)">H</text>
+    <g role="img" aria-label="H" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(344.31855 144.39842) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-72" x="0"/></g>
    </g>
    <g id="text_190">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="405.950128" y="152.387291" transform="rotate(-0 405.950128 152.387291)">T</text>
+    <g role="img" aria-label="T" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(403.95125 153.13279) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-84" x="0"/></g>
    </g>
    <g id="text_191">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="387.394454" y="208.184579" transform="rotate(-0 387.394454 208.184579)">N</text>
+    <g role="img" aria-label="N" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(385.00627 208.93008) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-78" x="0"/></g>
    </g>
    <g id="text_192">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="336.622812" y="180.728902" transform="rotate(-0 336.622812 180.728902)">S</text>
+    <g role="img" aria-label="S" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(334.63539 181.47440) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-83" x="0"/></g>
    </g>
    <g id="text_193">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="371.81232" y="136.349431" transform="rotate(-0 371.81232 136.349431)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(369.68095 137.09493) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_194">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="408.682283" y="177.907237" transform="rotate(-0 408.682283 177.907237)">V</text>
+    <g role="img" aria-label="V" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(406.55091 178.65274) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-86" x="0"/></g>
    </g>
    <g id="text_195">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="362.270572" y="206.426474" transform="rotate(-0 362.270572 206.426474)">N</text>
+    <g role="img" aria-label="N" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(359.88239 207.17197) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-78" x="0"/></g>
    </g>
    <g id="text_196">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="342.650085" y="156.770456" transform="rotate(-0 342.650085 156.770456)">P</text>
+    <g role="img" aria-label="P" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(340.53671 157.51596) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-80" x="0"/></g>
    </g>
    <g id="text_197">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="393.900576" y="146.296571" transform="rotate(-0 393.900576 146.296571)">F</text>
+    <g role="img" aria-label="F" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(392.04892 147.04207) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-70" x="0"/></g>
    </g>
    <g id="text_198">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="395.277125" y="197.505879" transform="rotate(-0 395.277125 197.505879)">I</text>
+    <g role="img" aria-label="I" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(394.36602 198.25138) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-73" x="0"/></g>
    </g>
    <g id="text_199">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="345.678396" y="190.118814" transform="rotate(-0 345.678396 190.118814)">Y</text>
+    <g role="img" aria-label="Y" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(343.66643 190.86431) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-89" x="0"/></g>
    </g>
    <g id="text_200">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="361.232451" y="143.585704" transform="rotate(-0 361.232451 143.585704)">A</text>
+    <g role="img" aria-label="A" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(359.04710 144.33120) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-65" x="0"/></g>
    </g>
    <g id="text_201">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="403.401884" y="166.476656" transform="rotate(-0 403.401884 166.476656)">Y</text>
+    <g role="img" aria-label="Y" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(401.38992 167.22216) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-89" x="0"/></g>
    </g>
    <g id="text_202">
-    <text style="font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e4d" x="374.201511" y="203.177261" transform="rotate(-0 374.201511 203.177261)">R</text>
+    <g role="img" aria-label="R" fill="#162e4d" stroke="#162e4d" stroke-width="62" stroke-linejoin="round" transform="translate(372.13884 203.92276) scale(0.00327148 -0.00327148)"><use xlink:href="#roboto-82" x="0"/></g>
    </g>
   </g>
   <g id="axes_2">
@@ -1524,7 +1526,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_203">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #495f77" x="131.250132" y="488.481461" transform="rotate(-0 131.250132 488.481461)">0</text>
+      <g role="img" aria-label="0" fill="#495f77" stroke-linejoin="round" transform="translate(129.00404 488.48146) scale(0.00390625 -0.00390625)"><use xlink:href="#roboto-48" x="0"/></g>
      </g>
     </g>
     <g id="xtick_2">
@@ -1534,7 +1536,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_204">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #495f77" x="209.625066" y="488.481461" transform="rotate(-0 209.625066 488.481461)">25</text>
+      <g role="img" aria-label="25" fill="#495f77" stroke-linejoin="round" transform="translate(205.13288 488.48146) scale(0.00390625 -0.00390625)"><use xlink:href="#roboto-50" x="0"/><use xlink:href="#roboto-53" x="1150"/></g>
      </g>
     </g>
     <g id="xtick_3">
@@ -1544,7 +1546,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_205">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #495f77" x="288" y="488.481461" transform="rotate(-0 288 488.481461)">50</text>
+      <g role="img" aria-label="50" fill="#495f77" stroke-linejoin="round" transform="translate(283.50781 488.48146) scale(0.00390625 -0.00390625)"><use xlink:href="#roboto-53" x="0"/><use xlink:href="#roboto-48" x="1150"/></g>
      </g>
     </g>
     <g id="xtick_4">
@@ -1554,7 +1556,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_206">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #495f77" x="366.374934" y="488.481461" transform="rotate(-0 366.374934 488.481461)">75</text>
+      <g role="img" aria-label="75" fill="#495f77" stroke-linejoin="round" transform="translate(361.88275 488.48146) scale(0.00390625 -0.00390625)"><use xlink:href="#roboto-55" x="0"/><use xlink:href="#roboto-53" x="1150"/></g>
      </g>
     </g>
     <g id="xtick_5">
@@ -1564,11 +1566,11 @@ L 0 3.5
       </g>
      </g>
      <g id="text_207">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #495f77" x="444.749868" y="488.481461" transform="rotate(-0 444.749868 488.481461)">100</text>
+      <g role="img" aria-label="100" fill="#495f77" stroke-linejoin="round" transform="translate(438.01159 488.48146) scale(0.00390625 -0.00390625)"><use xlink:href="#roboto-49" x="0"/><use xlink:href="#roboto-48" x="1150"/><use xlink:href="#roboto-48" x="2300"/></g>
      </g>
     </g>
     <g id="text_208">
-     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #495f77" x="288" y="501.241929" transform="rotate(-0 288 501.241929)">Cholesterol occupancy (%)</text>
+     <g role="img" aria-label="Cholesterol occupancy (%)" fill="#495f77" stroke-linejoin="round" transform="translate(234.87012 501.24193) scale(0.00439453 -0.00439453)"><use xlink:href="#roboto-67" x="0"/><use xlink:href="#roboto-104" x="1333"/><use xlink:href="#roboto-111" x="2461"/><use xlink:href="#roboto-108" x="3629"/><use xlink:href="#roboto-101" x="4126"/><use xlink:href="#roboto-115" x="5211"/><use xlink:href="#roboto-116" x="6267"/><use xlink:href="#roboto-101" x="6936"/><use xlink:href="#roboto-114" x="8021"/><use xlink:href="#roboto-111" x="8714"/><use xlink:href="#roboto-108" x="9882"/><use xlink:href="#roboto-111" x="10886"/><use xlink:href="#roboto-99" x="12054"/><use xlink:href="#roboto-99" x="13126"/><use xlink:href="#roboto-117" x="14198"/><use xlink:href="#roboto-112" x="15327"/><use xlink:href="#roboto-97" x="16476"/><use xlink:href="#roboto-110" x="17590"/><use xlink:href="#roboto-99" x="18720"/><use xlink:href="#roboto-121" x="19792"/><use xlink:href="#roboto-40" x="21268"/><use xlink:href="#roboto-37" x="21968"/><use xlink:href="#roboto-41" x="23468"/></g>
     </g>
    </g>
    <g id="matplotlib.axis_2"/>
