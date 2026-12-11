@@ -130,8 +130,9 @@ def test_seeded_parallel_tasks_are_reproducible():
 
     def draws(num_cpus):
         np.random.seed(1)
-        return api._spawn_pmap(_random_draw, range(8), num_cpus=num_cpus)
+        draws = api._spawn_pmap(_random_draw, range(8), num_cpus=num_cpus)
+        return draws, np.random.random()
 
-    first = draws(2)
+    first, next_draw = draws(2)
     assert len(set(first)) == len(first), "every task should draw from its own seed"
-    assert first == draws(2) == draws(3)
+    assert (first, next_draw) == draws(1) == draws(2) == draws(3)

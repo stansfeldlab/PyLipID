@@ -22,6 +22,7 @@ import os
 import re
 import warnings
 import mdtraj as md
+from mdtraj.utils import box_vectors_to_lengths_and_angles
 import numpy as np
 np.seterr(all='ignore')
 from scipy.sparse import coo_matrix
@@ -41,7 +42,7 @@ from ..plot import plot_residue_data, plot_corrcoef, plot_residue_data_logo
 from ..util import check_dir, write_PDB, write_pymol_script, sparse_corrcoef, get_traj_info
 
 def _spawn_pmap(func, *iterables, num_cpus=None, desc=None):
-    """Parallel map using multiprocessing with 'spawn' (macOS-safe)."""
+    """Map seeded tasks directly with one worker or in spawned processes."""
     iterables = [list(it) for it in iterables]
     if not iterables:
         return []
@@ -54,6 +55,13 @@ def _spawn_pmap(func, *iterables, num_cpus=None, desc=None):
     # the parent's, so np.random.seed() in the calling script makes results reproducible for any number of workers.
     seeds = np.random.randint(0, 2**32 - 1, size=n, dtype=np.uint32)
     args_iterable = list(zip(seeds, zip(*iterables)))
+    if num_cpus == 1:
+        random_state = np.random.get_state()
+        try:
+            return [_seeded_call(func, task) for task in tqdm(args_iterable, total=n, desc=desc)]
+        finally:
+            # Worker seeding must not change the caller's random stream.
+            np.random.set_state(random_state)
     ctx = get_context("spawn")
     with ctx.Pool(processes=num_cpus) as pool:
         # imap (rather than starmap) so the progress bar follows the calculation; chunks as starmap would
@@ -66,6 +74,19 @@ def _seeded_call(func, seed_args):
     seed, args = seed_args
     np.random.seed(seed)
     return func(*args)
+
+
+class _MixedChunkDistanceKernels(Exception):
+    """MDTraj would use different distance kernels for different chunks."""
+
+
+def _distance_kernel(traj):
+    """Identify the kernel MDTraj would use for a whole batch of frames."""
+    boxes = traj.unitcell_vectors
+    if boxes is None:
+        return "nonperiodic"
+    _, _, _, alpha, beta, gamma = box_vectors_to_lengths_and_angles(*boxes.transpose(1, 0, 2))
+    return "orthogonal" if np.allclose((alpha, beta, gamma), 90) else "triclinic"
 
 
 # Residue contacts are calculated in batches of residues, with one md.compute_distances call per batch: each call
@@ -449,13 +470,22 @@ class LipidInteraction:
             Maximum number of sampled frames to process together when reading with MDTraj's iterator.
             None loads the whole trajectory. Contacts remain continuous across chunks. The contact histories
             and correlation data are retained in memory. Some formats, including PDB, are loaded in full
-            by MDTraj even when using the iterator.
+            by MDTraj even when using the iterator. If chunks would use different MDTraj distance
+            kernels, contact collection restarts with the whole trajectory to preserve cutoff decisions.
 
         """
         if chunk_size is not None:
             chunk_size = index(chunk_size)
             if chunk_size < 1:
                 raise ValueError("chunk_size must be a positive integer or None")
+        try:
+            return self._collect_residue_contacts(num_cpus, chunk_size)
+        except _MixedChunkDistanceKernels:
+            warnings.warn("Trajectory chunks select different MDTraj distance kernels. "
+                          "Reloading trajectories in full to preserve contact decisions.", stacklevel=2)
+        return self._collect_residue_contacts(num_cpus, None)
+
+    def _collect_residue_contacts(self, num_cpus, chunk_size):
         self._protein_ref = None
         self._lipid_ref = None
         self._T_total = []
@@ -480,10 +510,16 @@ class LipidInteraction:
                 else:
                     chunks = md.iterload(filename, chunk=chunk_size, **load_kwargs)
                 n_frames = 0
+                previous_kernel = None
                 start_times, molecules, frames = [], [], []
                 for traj in chunks:
                     if not traj.n_frames:
                         continue
+                    if chunk_size is not None:
+                        kernel = _distance_kernel(traj)
+                        if previous_kernel is not None and kernel != previous_kernel:
+                            raise _MixedChunkDistanceKernels
+                        previous_kernel = kernel
                     if not n_frames:
                         traj_info, self._protein_ref, self._lipid_ref = get_traj_info(traj, lipid=self._lipid,
                                                                                       lipid_atoms=self._lipid_atoms,
