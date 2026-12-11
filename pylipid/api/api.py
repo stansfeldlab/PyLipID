@@ -16,6 +16,7 @@
 
 from collections import defaultdict
 from functools import partial
+from operator import index
 import pickle
 import os
 import re
@@ -412,7 +413,7 @@ class LipidInteraction:
     ########################################
     #     interaction calculation
     ########################################
-    def collect_residue_contacts(self, num_cpus=None):
+    def collect_residue_contacts(self, num_cpus=None, chunk_size=None):
         r"""Create contacting lipid index for residues.
 
         This function creates contacting lipid index for residues that are used for the rest of calculation in PyLipID.
@@ -444,7 +445,17 @@ class LipidInteraction:
             Number of worker processes for the contact calculation. If None, all the available CPUs are used (for
             systems large enough to benefit). 1 calculates the contacts in the main process.
 
+        chunk_size : int or None, optional, default=None
+            Maximum number of sampled frames to process together when reading with MDTraj's iterator.
+            None loads the whole trajectory. Contacts remain continuous across chunks. The contact histories
+            and correlation data are retained in memory. Some formats, including PDB, are loaded in full
+            by MDTraj even when using the iterator.
+
         """
+        if chunk_size is not None:
+            chunk_size = index(chunk_size)
+            if chunk_size < 1:
+                raise ValueError("chunk_size must be a positive integer or None")
         self._protein_ref = None
         self._lipid_ref = None
         self._T_total = []
@@ -462,96 +473,124 @@ class LipidInteraction:
             # calculate interactions from trajectories
             for traj_idx in trange(len(self._trajfile_list), desc="COLLECT INTERACTIONS FROM TRAJECTORIES",
                                    total=len(self._trajfile_list)):
-                traj = md.load(self._trajfile_list[traj_idx], top=self._topfile_list[traj_idx], stride=self._stride)
-                traj_info, self._protein_ref, self._lipid_ref = get_traj_info(traj, lipid=self._lipid,
-                                                                              lipid_atoms=self._lipid_atoms,
-                                                                              resi_offset=self._resi_offset,
-                                                                              nprot=self._nprot,
-                                                                              protein_ref=self._protein_ref,
-                                                                              lipid_ref=self._lipid_ref)
+                filename = self._trajfile_list[traj_idx]
+                load_kwargs = dict(top=self._topfile_list[traj_idx], stride=self._stride)
+                if chunk_size is None:
+                    chunks = (md.load(filename, **load_kwargs),)
+                else:
+                    chunks = md.iterload(filename, chunk=chunk_size, **load_kwargs)
+                n_frames = 0
+                start_times, molecules, frames = [], [], []
+                for traj in chunks:
+                    if not traj.n_frames:
+                        continue
+                    if not n_frames:
+                        traj_info, self._protein_ref, self._lipid_ref = get_traj_info(traj, lipid=self._lipid,
+                                                                                      lipid_atoms=self._lipid_atoms,
+                                                                                      resi_offset=self._resi_offset,
+                                                                                      nprot=self._nprot,
+                                                                                      protein_ref=self._protein_ref,
+                                                                                      lipid_ref=self._lipid_ref)
+                        if len(self._protein_residue_id) == 0:
+                            self._protein_residue_id = traj_info["protein_residue_id"]
+                            self._residue_list = traj_info["residue_list"]
+                            self._nresi_per_protein = len(self._residue_list)
+                            self._duration = dict()
+                            self._occupancy = dict()
+                            self._lipid_count = dict()
+                            self._contact_residues_high = {residue_id: [] for residue_id in self._protein_residue_id}
+                            self._contact_residues_low = {residue_id: [] for residue_id in self._protein_residue_id}
+                            self._koff = np.zeros(self._nresi_per_protein)
+                            self._koff_boot = np.zeros(self._nresi_per_protein)
+                            self._r_squared = np.zeros(self._nresi_per_protein)
+                            self._r_squared_boot = np.zeros(self._nresi_per_protein)
+                            self._res_time = np.zeros(self._nresi_per_protein)
+                            self._residue_map = {residue_name: residue_id
+                                                 for residue_id, residue_name in zip(self._protein_residue_id, self._residue_list)}
+                        else:
+                            assert len(self._protein_residue_id) == len(traj_info["protein_residue_id"]), \
+                                "Trajectory {} contains {} residues whereas trajectory {} contains {} residues".format(
+                                    traj_idx, len(traj_info["protein_residue_id"]), traj_idx - 1, len(self._protein_residue_id))
+                        # Pre-flatten all lipid atom indices and build a boundary index so we can
+                        # slice out each residue's distances to all lipid atoms from one array.
+                        flat_lipid_atoms = np.concatenate(traj_info["lipid_residue_atomid_list"])
+                        lipid_sizes = np.array([len(a) for a in traj_info["lipid_residue_atomid_list"]])
+                        lipid_boundaries = np.concatenate([[0], np.cumsum(lipid_sizes)])
+                        n_flat = len(flat_lipid_atoms)
+                        protein_copies = traj_info["protein_residue_atomid_list"]
+                        residue_boundaries = np.cumsum([0, *(len(copy) for copy in protein_copies)])
+                        all_residue_atoms = [atoms for copy in protein_copies for atoms in copy]
+                        pairs_per_frame = sum(map(len, all_residue_atoms)) * n_flat
+                        n_lipids = len(lipid_sizes)
+                        for residue_id in self._protein_residue_id:
+                            self._contact_residues_high[residue_id].extend([] for _ in protein_copies)
+                            self._contact_residues_low[residue_id].extend([] for _ in protein_copies)
+                    if len(start_times) < 2:
+                        start_times.extend(traj.time[:2 - len(start_times)])
+                    n_distances = pairs_per_frame * traj.n_frames
+                    shm, has_box, max_batch = None, False, _MAX_BATCH_DISTANCES
+                    use_workers = num_cpus > 1 and n_distances >= _MIN_PARALLEL_DISTANCES
+                    all_contacts = periodic_contacts(traj, all_residue_atoms,
+                                                     flat_lipid_atoms, lipid_boundaries, self._cutoffs)
+                    for protein_idx, residue_atomid_list in enumerate(protein_copies):
+                        if all_contacts is not None:
+                            batches = [range(len(residue_atomid_list))]
+                            start, stop = residue_boundaries[protein_idx:protein_idx + 2]
+                            batch_results = [all_contacts[start:stop]]
+                        else:
+                            if use_workers and shm is None:
+                                try:
+                                    shm, has_box = _traj_to_shared_memory(traj)
+                                except OSError as error:
+                                    use_workers = False
+                                    warnings.warn("Shared memory unavailable ({}); calculating contacts in the main "
+                                                  "process.".format(error))
+                                else:
+                                    if pool is None:
+                                        pool = get_context("spawn").Pool(processes=num_cpus)
+                                    # At least four batches per worker for load balancing.
+                                    max_batch = min(_MAX_BATCH_DISTANCES, max(n_distances // (4 * num_cpus), 1))
+                            batches = _contact_batches(residue_atomid_list, n_flat, traj.n_frames, max_batch)
+                            batch_atoms = [[residue_atomid_list[residue_id] for residue_id in batch] for batch in batches]
+                            desc = "  Traj {:d} prot {:d} residue batches".format(traj_idx, protein_idx)
+                            if shm is not None:
+                                tasks = [(shm.name, traj.n_frames, traj.n_atoms, has_box, atoms, flat_lipid_atoms,
+                                          lipid_boundaries, self._cutoffs) for atoms in batch_atoms]
+                                batch_results = tqdm(pool.imap(_batch_contacts_worker, tasks), total=len(tasks), desc=desc,
+                                                     leave=False)
+                            else:
+                                batch_results = (_batch_contacts(traj, atoms, flat_lipid_atoms, lipid_boundaries,
+                                                                 self._cutoffs)
+                                                 for atoms in tqdm(batch_atoms, desc=desc, leave=False))
+                        for batch, results in zip(batches, batch_results):
+                            for residue_id, (contact_low, contact_high, frame_id_set_low, lipid_id_set_low, distances) \
+                                    in zip(batch, results):
+                                contact_idx = traj_idx * self._nprot + protein_idx
+                                self._contact_residues_high[residue_id][contact_idx].extend(contact_high)
+                                self._contact_residues_low[residue_id][contact_idx].extend(contact_low)
+                                if len(frame_id_set_low):
+                                    molecules.append(protein_idx * n_lipids + lipid_id_set_low)
+                                    frames.append(n_frames + frame_id_set_low)
+                                    row.append(np.full(len(frame_id_set_low), residue_id, dtype=int))
+                                    data.append(distances)
+                    if shm is not None:
+                        shm.close()
+                        shm.unlink()
+                        shm = None
+                    n_frames += traj.n_frames
+                if not n_frames:
+                    raise ValueError("Trajectory contains no frames: {}".format(filename))
                 if self._dt_traj is None:
-                    timestep = traj.timestep / 1000000.0 if self._timeunit == "us" else traj.timestep / 1000.0
+                    if len(start_times) < 2:
+                        raise ValueError("Specify dt_traj for a trajectory with only one frame")
+                    timestep = (start_times[1] - start_times[0]) / (1000000.0 if self._timeunit == "us" else 1000.0)
                 else:
                     timestep = float(self._dt_traj * self._stride)
-                self._T_total.append((traj.n_frames - 1) * timestep)
+                self._T_total.append((n_frames - 1) * timestep)
                 self._timesteps.append(timestep)
-                if len(self._protein_residue_id) == 0:
-                    self._protein_residue_id = traj_info["protein_residue_id"]
-                    self._residue_list = traj_info["residue_list"]
-                    self._nresi_per_protein = len(self._residue_list)
-                    self._duration = dict()
-                    self._occupancy = dict()
-                    self._lipid_count = dict()
-                    self._contact_residues_high = {residue_id: [] for residue_id in self._protein_residue_id}
-                    self._contact_residues_low = {residue_id: [] for residue_id in self._protein_residue_id}
-                    self._koff = np.zeros(self._nresi_per_protein)
-                    self._koff_boot = np.zeros(self._nresi_per_protein)
-                    self._r_squared = np.zeros(self._nresi_per_protein)
-                    self._r_squared_boot = np.zeros(self._nresi_per_protein)
-                    self._res_time = np.zeros(self._nresi_per_protein)
-                    self._residue_map = {residue_name: residue_id
-                                         for residue_id, residue_name in zip(self._protein_residue_id, self._residue_list)}
-                else:
-                    assert len(self._protein_residue_id) == len(traj_info["protein_residue_id"]), \
-                        "Trajectory {} contains {} residues whereas trajectory {} contains {} residues".format(
-                            traj_idx, len(traj_info["protein_residue_id"]), traj_idx - 1, len(self._protein_residue_id))
-                ncol_per_protein = len(traj_info["lipid_residue_atomid_list"]) * traj.n_frames
-                # Pre-flatten all lipid atom indices and build a boundary index so we can
-                # slice out each residue's distances to all lipid atoms from one array.
-                flat_lipid_atoms = np.concatenate(traj_info["lipid_residue_atomid_list"])
-                lipid_sizes = np.array([len(a) for a in traj_info["lipid_residue_atomid_list"]])
-                lipid_boundaries = np.concatenate([[0], np.cumsum(lipid_sizes)])
-                n_flat = len(flat_lipid_atoms)
-                n_distances = sum(len(atoms) for atoms_list in traj_info["protein_residue_atomid_list"]
-                                  for atoms in atoms_list) * n_flat * traj.n_frames
-                shm, has_box, max_batch = None, False, _MAX_BATCH_DISTANCES
-                use_workers = num_cpus > 1 and n_distances >= _MIN_PARALLEL_DISTANCES
-                for protein_idx in np.arange(self._nprot, dtype=int):
-                    residue_atomid_list = traj_info["protein_residue_atomid_list"][protein_idx]
-                    contacts = periodic_contacts(traj, residue_atomid_list, flat_lipid_atoms, lipid_boundaries,
-                                                 self._cutoffs)
-                    if contacts is not None:
-                        batches, batch_results = [range(len(residue_atomid_list))], [contacts]
-                    else:
-                        if use_workers and shm is None:
-                            try:
-                                shm, has_box = _traj_to_shared_memory(traj)
-                            except OSError as error:
-                                use_workers = False
-                                warnings.warn("Shared memory unavailable ({}); calculating contacts in the main "
-                                              "process.".format(error))
-                            else:
-                                if pool is None:
-                                    pool = get_context("spawn").Pool(processes=num_cpus)
-                                # At least four batches per worker for load balancing.
-                                max_batch = min(_MAX_BATCH_DISTANCES, max(n_distances // (4 * num_cpus), 1))
-                        batches = _contact_batches(residue_atomid_list, n_flat, traj.n_frames, max_batch)
-                        batch_atoms = [[residue_atomid_list[residue_id] for residue_id in batch] for batch in batches]
-                        desc = "  Traj {:d} prot {:d} residue batches".format(traj_idx, protein_idx)
-                        if shm is not None:
-                            tasks = [(shm.name, traj.n_frames, traj.n_atoms, has_box, atoms, flat_lipid_atoms,
-                                      lipid_boundaries, self._cutoffs) for atoms in batch_atoms]
-                            batch_results = tqdm(pool.imap(_batch_contacts_worker, tasks), total=len(tasks), desc=desc,
-                                                 leave=False)
-                        else:
-                            batch_results = (_batch_contacts(traj, atoms, flat_lipid_atoms, lipid_boundaries,
-                                                             self._cutoffs)
-                                             for atoms in tqdm(batch_atoms, desc=desc, leave=False))
-                    for batch, results in zip(batches, batch_results):
-                        for residue_id, (contact_low, contact_high, frame_id_set_low, lipid_id_set_low, distances) \
-                                in zip(batch, results):
-                            self._contact_residues_high[residue_id].append(contact_high)
-                            self._contact_residues_low[residue_id].append(contact_low)
-                            # update coordinates for coo_matrix
-                            col.append(ncol_start + ncol_per_protein * protein_idx + lipid_id_set_low * traj.n_frames +
-                                       frame_id_set_low)
-                            row.append(np.full(len(frame_id_set_low), residue_id, dtype=int))
-                            data.append(distances)
-                if shm is not None:
-                    shm.close()
-                    shm.unlink()
-                    shm = None
-                ncol_start += ncol_per_protein * self._nprot
+                if molecules:
+                    col.append(ncol_start + np.concatenate(molecules) * n_frames + np.concatenate(frames))
+                ncol_start += n_lipids * n_frames * self._nprot
         finally:
             if pool is not None:
                 # all results have been collected unless an error interrupted the calculation
@@ -561,9 +600,9 @@ class LipidInteraction:
                 shm.close()
                 shm.unlink()
         # calculate correlation coefficient matrix
-        row = np.concatenate(row)
-        col = np.concatenate(col)
-        data = np.concatenate(data)
+        row = np.concatenate(row) if row else np.empty(0, dtype=int)
+        col = np.concatenate(col) if col else np.empty(0, dtype=int)
+        data = np.concatenate(data) if data else np.empty(0, dtype=np.float32)
         contact_info = coo_matrix((data, (row, col)), shape=(self._nresi_per_protein, ncol_start))
         self.interaction_corrcoef = sparse_corrcoef(contact_info)
         self.dataset = pd.DataFrame({"Residue": [residue for residue in self._residue_list],
