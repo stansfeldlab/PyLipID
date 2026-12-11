@@ -27,6 +27,7 @@ from scipy.sparse import coo_matrix
 import pandas as pd
 from tqdm import trange, tqdm
 from multiprocessing import get_context, shared_memory
+from .contact_search import periodic_contacts
 from ..func import cal_contact_residues
 from ..func import Duration
 from ..func import cal_lipidcount, cal_occupancy
@@ -433,9 +434,9 @@ class LipidInteraction:
         The class attribute :meth:`~LipidInteraction.dataset` which stores the summary of lipid interaction as a
         pandas.DataFrame object, is initialized in this method.
 
-        Residues are processed in batches. For larger systems the batches are shared between worker processes that
-        read the trajectory coordinates from shared memory; small systems are calculated in the main process. The
-        results are the same either way.
+        Large periodic systems can use a neighbour search to select pairs for MDTraj's distance calculation.
+        When exhaustive distances are needed, residues are processed in batches. Large batches can be distributed
+        between worker processes using shared trajectory coordinates.
 
         Parameters
         ----------
@@ -504,32 +505,38 @@ class LipidInteraction:
                 n_distances = sum(len(atoms) for atoms_list in traj_info["protein_residue_atomid_list"]
                                   for atoms in atoms_list) * n_flat * traj.n_frames
                 shm, has_box, max_batch = None, False, _MAX_BATCH_DISTANCES
-                if num_cpus > 1 and n_distances >= _MIN_PARALLEL_DISTANCES:
-                    try:
-                        shm, has_box = _traj_to_shared_memory(traj)
-                    except OSError as error:
-                        # e.g. a small /dev/shm in a container: fall back to the main process
-                        warnings.warn("Shared memory unavailable ({}); calculating contacts in the main "
-                                      "process.".format(error))
-                    if shm is not None:
-                        if pool is None:
-                            pool = get_context("spawn").Pool(processes=num_cpus)
-                        # at least ~4 batches per worker, for load balancing
-                        max_batch = min(_MAX_BATCH_DISTANCES, max(n_distances // (4 * num_cpus), 1))
+                use_workers = num_cpus > 1 and n_distances >= _MIN_PARALLEL_DISTANCES
                 for protein_idx in np.arange(self._nprot, dtype=int):
                     residue_atomid_list = traj_info["protein_residue_atomid_list"][protein_idx]
-                    batches = _contact_batches(residue_atomid_list, n_flat, traj.n_frames, max_batch)
-                    batch_atomid_lists = [[residue_atomid_list[residue_id] for residue_id in batch] for batch in batches]
-                    desc = "  Traj {:d} prot {:d} residue batches".format(traj_idx, protein_idx)
-                    if pool is not None and shm is not None:
-                        tasks = [(shm.name, traj.n_frames, traj.n_atoms, has_box, atomid_lists, flat_lipid_atoms,
-                                  lipid_boundaries, self._cutoffs) for atomid_lists in batch_atomid_lists]
-                        batch_results = tqdm(pool.imap(_batch_contacts_worker, tasks), total=len(tasks), desc=desc,
-                                             leave=False)
+                    contacts = periodic_contacts(traj, residue_atomid_list, flat_lipid_atoms, lipid_boundaries,
+                                                 self._cutoffs)
+                    if contacts is not None:
+                        batches, batch_results = [range(len(residue_atomid_list))], [contacts]
                     else:
-                        batch_results = (_batch_contacts(traj, atomid_lists, flat_lipid_atoms, lipid_boundaries,
-                                                         self._cutoffs)
-                                         for atomid_lists in tqdm(batch_atomid_lists, desc=desc, leave=False))
+                        if use_workers and shm is None:
+                            try:
+                                shm, has_box = _traj_to_shared_memory(traj)
+                            except OSError as error:
+                                use_workers = False
+                                warnings.warn("Shared memory unavailable ({}); calculating contacts in the main "
+                                              "process.".format(error))
+                            else:
+                                if pool is None:
+                                    pool = get_context("spawn").Pool(processes=num_cpus)
+                                # At least four batches per worker for load balancing.
+                                max_batch = min(_MAX_BATCH_DISTANCES, max(n_distances // (4 * num_cpus), 1))
+                        batches = _contact_batches(residue_atomid_list, n_flat, traj.n_frames, max_batch)
+                        batch_atoms = [[residue_atomid_list[residue_id] for residue_id in batch] for batch in batches]
+                        desc = "  Traj {:d} prot {:d} residue batches".format(traj_idx, protein_idx)
+                        if shm is not None:
+                            tasks = [(shm.name, traj.n_frames, traj.n_atoms, has_box, atoms, flat_lipid_atoms,
+                                      lipid_boundaries, self._cutoffs) for atoms in batch_atoms]
+                            batch_results = tqdm(pool.imap(_batch_contacts_worker, tasks), total=len(tasks), desc=desc,
+                                                 leave=False)
+                        else:
+                            batch_results = (_batch_contacts(traj, atoms, flat_lipid_atoms, lipid_boundaries,
+                                                             self._cutoffs)
+                                             for atoms in tqdm(batch_atoms, desc=desc, leave=False))
                     for batch, results in zip(batches, batch_results):
                         for residue_id, (contact_low, contact_high, frame_id_set_low, lipid_id_set_low, distances) \
                                 in zip(batch, results):

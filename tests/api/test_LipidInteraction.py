@@ -98,6 +98,7 @@ def test_pylipid_workflow(li, real_traj_dir):
 def test_parallel_contacts_match_serial(real_traj_dir, tmp_path, monkeypatch):
     """Worker processes reading coordinates from shared memory give exactly the serial results."""
     from pylipid.api import api
+    monkeypatch.setattr(api, "periodic_contacts", lambda *args: None)
 
     def contacts(num_cpus):
         li = LipidInteraction(real_traj_dir["trajfile_list"][:1], cutoffs=real_traj_dir["cutoffs"],
